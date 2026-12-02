@@ -1,0 +1,6 @@
+{
+  "conf_threshold": 0.6,
+  "consensus_N": 2,
+  "channel_R": {},
+  "notes": "ba-workbench 自迭代引擎参数。conf_threshold=对抗共识门置信度阈值；consensus_N=最小共识源数；由 --tune 依据 meta_feedback.jsonl 自动微调。"
+}

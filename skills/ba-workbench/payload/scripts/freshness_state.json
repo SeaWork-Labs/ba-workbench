@@ -1,0 +1,92 @@
+{
+  "全国人大法规库": {
+    "host": "flk.npc.gov.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "国家网信办": {
+    "host": "www.cac.gov.cn",
+    "status": 403,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "工信部": {
+    "host": "www.miit.gov.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "国家标准信息公共服务平台": {
+    "host": "std.samr.gov.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "中国人民银行": {
+    "host": "www.pbc.gov.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "国家统计局": {
+    "host": "www.stats.gov.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "上海证券交易所": {
+    "host": "www.sse.com.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "深圳证券交易所": {
+    "host": "www.szse.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "巨潮资讯网": {
+    "host": "www.cninfo.com.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "Gartner": {
+    "host": "www.gartner.com",
+    "status": 403,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "艾瑞咨询": {
+    "host": "www.iresearch.cn",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "EUR-Lex（欧盟官方公报）": {
+    "host": "eur-lex.europa.eu",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "ISO": {
+    "host": "www.iso.org",
+    "status": 403,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "World Bank": {
+    "host": "www.worldbank.org",
+    "status": 200,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  },
+  "WEF": {
+    "host": "www.weforum.org",
+    "status": 403,
+    "responded": true,
+    "checked": "2026-11-22T02:26:10+08:00"
+  }
+}
